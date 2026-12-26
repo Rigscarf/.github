@@ -33,5 +33,5 @@ Each project we build is a distinct thread woven into a single studio. The four 
 
 ### Connect
 
-- **Community:** [Join our Discord](https://discord.com/invite/RRBqdfYxD)
+- **Community:** [Join our Discord](https://discord.gg/QaSJEfntfw)
 - **Email:** [rigscarf@gmail.com](mailto:rigscarf@gmail.com)
