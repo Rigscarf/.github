@@ -31,7 +31,7 @@ Each project we build is a distinct thread woven into a single studio. The four 
 
 > Most of our products are currently crafted in private repositories while in active development. Select tools, open components, and releases will be published here as they mature.
 
-### Contact
+### Connect
 
-For inquiries, collaborations, or just to say hello:  
-[rigscarf@gmail.com](mailto:rigscarf@gmail.com)
+- **Community:** [Join our Discord](https://discord.com/invite/RRBqdfYxD)
+- **Email:** [rigscarf@gmail.com](mailto:rigscarf@gmail.com)
