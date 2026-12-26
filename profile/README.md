@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/logo.png" alt="Rigscarf" width="112" />
+  <img src="https://raw.githubusercontent.com/Rigscarf/.github/main/profile/assets/logo.png" alt="Rigscarf" width="112" />
 </p>
 
 <h1 align="center">Rigscarf</h1>
